@@ -8,8 +8,7 @@ export const newApiBaseUrlStaging = "https://dav-api-staging-kb5tf.ondigitalocea
 export const newApiBaseUrlProduction =
 	"https://dav-api-ax6gp.ondigitalocean.app"
 export const websiteBaseUrlDevelopment = "http://localhost:3004"
-export const websiteBaseUrlStaging =
-	"https://storyline-staging-93s9b.ondigitalocean.app"
+export const websiteBaseUrlStaging = "https://staging.storyline.press"
 export const websiteBaseUrlProduction = "https://storyline.press"
 
 //#region Misc
