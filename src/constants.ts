@@ -5,8 +5,7 @@ export const apiBaseUrlProduction =
 	"https://dav-backend-tfpik.ondigitalocean.app"
 export const newApiBaseUrlDevelopment = "http://localhost:4000"
 export const newApiBaseUrlStaging = "https://dav-api-staging-kb5tf.ondigitalocean.app"
-export const newApiBaseUrlProduction =
-	"https://dav-api-ax6gp.ondigitalocean.app"
+export const newApiBaseUrlProduction = "https://api.storyline.press"
 export const websiteBaseUrlDevelopment = "http://localhost:3004"
 export const websiteBaseUrlStaging = "https://staging.storyline.press"
 export const websiteBaseUrlProduction = "https://storyline.press"
