@@ -80,6 +80,10 @@ if (environment == Environment.Production) {
 	setupTasks()
 }
 
+app.get("/health", (_req, res) => {
+	res.sendStatus(200)
+})
+
 app.use(
 	"/",
 	cors<cors.CorsRequest>(),
